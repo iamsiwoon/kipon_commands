@@ -1,7 +1,7 @@
 # kipon_commands
 Kipon's Rhinoceros 9 Commands
 
-## [⬇ Download Setup File](https://github.com/iamsiwoon/kipon_commands/releases/download/9.000/Kipon_Setup_9.000.py)
+## [Download Setup File](https://github.com/iamsiwoon/kipon_commands/releases/download/9.000/Kipon_Setup_9.000.py)
 
 1. 위 링크를 눌러 `Kipon_Setup` 파일 다운로드
 2. Rhino 9 명령 창에 `_RunPythonScript` 입력 후 다운로드한 파일 선택
